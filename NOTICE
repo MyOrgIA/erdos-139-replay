@@ -1,0 +1,23 @@
+Licenses in this repository
+
+1. Vendored formalization — plby/lean-proofs, commit
+   8822f7ddef30fadbd92e1c6ab4ed897af356af5e:
+   src/ErdosProblems/Erdos139.lean and src/Wikipedia/** (91 modules, verbatim,
+   unmodified). Apache License 2.0, Copyright (c) 2026 Boris Alexeev;
+   authors per file headers (OpenAI Codex / GPT-5.6 Sol; parts derived from
+   Formal Conjectures).
+
+2. FC statement snapshots — google-deepmind/formal-conjectures,
+   commit 0aa5d58b5378de6e94d15b858750e839e3d224ce (main HEAD, verified
+   2026-12-29): reference/FC139_snapshot.lean and
+   reference/FC_AP_Basic_snapshot.lean, verbatim, unmodified.
+   Apache License 2.0, Copyright 2025 The Formal Conjectures Authors.
+
+3. Bridge, restatement, controls, audit, harness — written for this replay
+   (DerFredy, 2026). Apache License 2.0.
+
+Mathematical content: Szemerédi's theorem (Endre Szemerédi, 1975); statement
+by the Formal Conjectures authors; Lean formalization by plby/Codex/GPT-5.6
+Sol. This repository contributes no mathematics — it reproduces and
+kernel-checks an existing machine-verified proof against the exact FC
+statement (reproducibility package).

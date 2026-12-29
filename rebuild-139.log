@@ -1,0 +1,28 @@
+===== bridge_check 2026-12-29T12:00:27Z =====
+[build] taskset -c 0-3 nice -n 10 timeout 14400 lake build
+ℹ [8788/8800] Replayed Wikipedia.SzemeredisTheorem.Main
+info: src/Wikipedia/SzemeredisTheorem/Main.lean:29:0: 'Wikipedia.SzemeredisTheorem.szemeredi' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8798/8800] Replayed FC139
+warning: src/FC139.lean:21:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: src/FC139.lean:25:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+Build completed successfully (8800 jobs).
+[build rc] 0
+[sorry-grep] vendored+bridge sources (expect none)
+src/FC139.lean:35:`Set.IsAPOfLengthFree.maxCard`) are **verbatim identical**; therefore the FC `sorry`ed
+src/FC139.lean:47:* the theorem is *proved* (not `sorry`ed) — in `Erdos139Bridge.lean`, inside this `FC139`
+src/Erdos139Bridge.lean:21:  transference, dense model — the complete Szemerédi development, 0 `sorry`).
+src/Erdos139Bridge.lean:55:-- (no `sorryAx`); the guard below fails the build otherwise.
+[axiom-audit] via LEAN_PATH (expect propext, Classical.choice, Quot.sound; NO sorryAx)
+[axiom-audit] LEAN_PATH=/opt/mathmining/replay-139/.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/LeanSearchClient//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/Qq//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/aesop//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/batteries//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/importGraph//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/mathlib//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/plausible//.lake/build/lib/lean:/opt/mathmining/replay-139/.lake/packages/proofwidgets//.lake/build/lib/lean
+'FC139.erdos_139' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos139.erdos_139' depends on axioms: [propext, Classical.choice, Quot.sound]
+[controls] expect 4 type-mismatch failures
+  controls/Control1.lean: FAILS as expected (type mismatch)
+  controls/Control2.lean: FAILS as expected (type mismatch)
+  controls/Control3.lean: FAILS as expected (type mismatch)
+  controls/Control4.lean: FAILS as expected (type mismatch)
+===== END 2026-12-29T12:00:53Z =====
